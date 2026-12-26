@@ -1,0 +1,39 @@
+{
+  "name": "ashby-jobs-scraper-mcp",
+  "version": "2.0.0",
+  "description": "Fast Go MCP server for 3,771 live Ashby boards (66K+ hydrated jobs, refreshed every 2h) with dual-layer multi-tier USD salaries + Notion/Cohere JD recovery, OpenAI Hybrid fix, applicationForm questions, recursive /teams & /departments trees, ?ashby_jid= single-job lookup, 614 YC startups, 1,289 official LinkedIn URLs, 19 SEC tickers, and Cross-ATS fallback.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "ashby-jobs-scraper-mcp": "bin/mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ashby",
+    "ashbyhq",
+    "ashby-jobs",
+    "jobs-api",
+    "careers",
+    "ats",
+    "hiring-signals",
+    "salary",
+    "y-combinator",
+    "startups",
+    "apify"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yun87457-web/ashby-jobs-scraper-mcp.git"
+  },
+  "homepage": "https://yun87457-web.github.io/ashby-jobs-scraper-mcp/",
+  "mcpName": "io.github.yun87457-web/ashby-jobs-scraper-mcp"
+}
