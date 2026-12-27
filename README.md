@@ -2,6 +2,8 @@
 
 ![Ours - Ashby Jobs Scraper v2.0 vs named Apify competitors](https://raw.githubusercontent.com/yun87457-web/adpulse-mcp-servers/main/assets/benchmarks/ashby-jobs-v20-comparison.png)
 
+[![yun87457-web/ashby-jobs-scraper-mcp MCP server](https://glama.ai/mcp/servers/yun87457-web/ashby-jobs-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/yun87457-web/ashby-jobs-scraper-mcp)
+
 **Zero-browser Go Ashby jobs scraper, 66,976-job global search index across 3,771 live verified Ashby boards (refreshed every 2 hours), and Streamable HTTP + `npx` MCP server — with 128 MB uncapped board streaming (OpenAI 878 jobs in 0.86s), dual-layer multi-tier USD salaries + Notion/Cohere JD recovery, OpenAI Hybrid false-remote accuracy, GraphQL application form schemas (`includeQuestions: true`), recursive `/teams` & `/departments` org trees, single-job `?ashby_jid=` resolution (`$0 closed_job`), 614 YC startups, 1,289 official LinkedIn pages, 19 verified SEC NYSE/Nasdaq tickers, and Cross-ATS fallback.**
 
 - **[Run Ashby Jobs Scraper on Apify Store](https://apify.com/spiky_closet/ashby-jobs-scraper)** — **FREE** (**$0 creator fee** · user pays Apify compute, ~$0.00006/batch run · filtered-out, unchanged delta & closed rows cost **$0**).
